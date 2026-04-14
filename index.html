@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ĐỀ 2 - Kiểm Tra Toán Trực Tuyến</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Times New Roman', Times, serif; font-size: 1.1rem; line-height: 1.6; }
+        .solution { display: none; margin-top: 15px; padding: 15px; background-color: #f0fdf4; border-left: 4px solid #22c55e; border-radius: 4px; }
+        .correct-text { color: #15803d; font-weight: bold; }
+        .wrong-text { color: #b91c1c; font-weight: bold; text-decoration: line-through; }
+        .question-box { margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px dashed #ccc; }
+        .radio-label { cursor: pointer; display: flex; align-items: flex-start; gap: 8px;}
+        input[type="radio"], input[type="text"] { margin-top: 6px; }
+        .part-title { font-weight: bold; text-transform: uppercase; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.25rem; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 pb-20">
+
+    <div class="max-w-4xl mx-auto bg-white p-6 md:p-10 shadow-lg mt-5 rounded-lg">
+        <h1 class="text-3xl font-bold text-center mb-6">ĐỀ 2</h1>
+
+        <!-- PHẦN 1 -->
+        <div class="part-title">PHẦN 1. Câu trắc nghiệm nhiều phương án lựa chọn (4 điểm).</div>
+        <p class="mb-4 italic">Thí sinh trả lời từ câu 1 đến câu 16. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</p>
+
+        <!-- Câu 1 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 1)</strong> Cho hàm số $f(x) = \frac{1}{x}$. Đạo hàm của $f$ tại $x = \sqrt{2}$ là:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q1" value="A"> <span><strong>A.</strong> $-\frac{1}{2}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q1" value="B"> <span><strong>B.</strong> $\frac{1}{\sqrt{2}}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q1" value="C"> <span><strong>C.</strong> $-\frac{1}{\sqrt{2}}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q1" value="D"> <span><strong>D.</strong> $\frac{1}{2}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Ta có $f'(x) = -\frac{1}{x^2}$. Thay $x = \sqrt{2}$ ta được $f'(\sqrt{2}) = -\frac{1}{(\sqrt{2})^2} = -\frac{1}{2}$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 2 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 2)</strong> Tính đạo hàm của hàm số $y = 5\sin x - 3\cos x$.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q2" value="A"> <span><strong>A.</strong> $5\cos x + 3\sin x$.</span></label>
+                <label class="radio-label"><input type="radio" name="q2" value="B"> <span><strong>B.</strong> $\cos x + 3\sin x$.</span></label>
+                <label class="radio-label"><input type="radio" name="q2" value="C"> <span><strong>C.</strong> $\cos x + \sin x$.</span></label>
+                <label class="radio-label"><input type="radio" name="q2" value="D"> <span><strong>D.</strong> $5\cos x - 3\sin x$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> $y' = 5(\sin x)' - 3(\cos x)' = 5\cos x - 3(-\sin x) = 5\cos x + 3\sin x$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 3 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 3)</strong> Tìm đạo hàm của hàm số $y = \pi^x$.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q3" value="A"> <span><strong>A.</strong> $y' = \pi^x \ln \pi$.</span></label>
+                <label class="radio-label"><input type="radio" name="q3" value="B"> <span><strong>B.</strong> $y' = \frac{\pi^x}{\ln \pi}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q3" value="C"> <span><strong>C.</strong> $y' = x\pi^{x-1} \ln \pi$.</span></label>
+                <label class="radio-label"><input type="radio" name="q3" value="D"> <span><strong>D.</strong> $y' = x\pi^{x-1}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Áp dụng công thức đạo hàm hàm số mũ $(a^x)' = a^x \ln a$. Vậy $y' = \pi^x \ln \pi$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 4 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 4)</strong> Hàm số $y = \frac{2x+5}{x-1}$ có đạo hàm là:</p>
+            <div class="grid grid-cols-2 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q4" value="A"> <span><strong>A.</strong> $y' = -\frac{7}{(x-1)^2}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q4" value="B"> <span><strong>B.</strong> $y' = \frac{3}{(x-1)^2}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q4" value="C"> <span><strong>C.</strong> $y' = \frac{-10}{(x-1)^2}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q4" value="D"> <span><strong>D.</strong> $y' = \frac{7}{(x-1)^2}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Áp dụng công thức tính nhanh đạo hàm hàm phân thức bậc nhất: $y' = \frac{2 \cdot (-1) - 5 \cdot 1}{(x-1)^2} = \frac{-7}{(x-1)^2}$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 5 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 5)</strong> Phương trình tiếp tuyến của đồ thị hàm số $f(x) = x^3 - 2x^2 + 3x$ tại điểm có hoành độ $x_0 = -1$ là:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q5" value="A"> <span><strong>A.</strong> $y = 10x + 4$.</span></label>
+                <label class="radio-label"><input type="radio" name="q5" value="B"> <span><strong>B.</strong> $y = 10x - 5$.</span></label>
+                <label class="radio-label"><input type="radio" name="q5" value="C"> <span><strong>C.</strong> $y = 2x - 4$.</span></label>
+                <label class="radio-label"><input type="radio" name="q5" value="D"> <span><strong>D.</strong> $y = 2x - 5$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Ta có $y_0 = f(-1) = (-1)^3 - 2(-1)^2 + 3(-1) = -6$. Đạo hàm $f'(x) = 3x^2 - 4x + 3 \Rightarrow f'(-1) = 3(-1)^2 - 4(-1) + 3 = 10$.<br>
+                Phương trình tiếp tuyến: $y = f'(-1)(x - x_0) + y_0 \Leftrightarrow y = 10(x + 1) - 6 \Leftrightarrow y = 10x + 4$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 6 -->
+        <div class="question-box" data-correct="C" data-type="mcq">
+            <p><strong>Câu 6)</strong> Một chất điểm chuyển động có phương trình $S(t) = t^3 + 4t^2 - 6t - 2$. Trong đó $t > 0$, $t$ tính bằng giây(s) và $S$ tính bằng mét(m). Gia tốc của chuyển động tại thời điểm $t = 1$ là:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q6" value="A"> <span><strong>A.</strong> $17m/s^2$.</span></label>
+                <label class="radio-label"><input type="radio" name="q6" value="B"> <span><strong>B.</strong> $24m/s^2$.</span></label>
+                <label class="radio-label"><input type="radio" name="q6" value="C"> <span><strong>C.</strong> $14m/s^2$.</span></label>
+                <label class="radio-label"><input type="radio" name="q6" value="D"> <span><strong>D.</strong> $12m/s^2$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Vận tốc $v(t) = S'(t) = 3t^2 + 8t - 6$. Gia tốc $a(t) = v'(t) = 6t + 8$. Tại $t = 1$, $a(1) = 6(1) + 8 = 14 \, m/s^2$. Chọn <strong>C</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 7 -->
+        <div class="question-box" data-correct="B" data-type="mcq">
+            <p><strong>Câu 7)</strong> Cho hàm số $y = \frac{ax+b}{x-1}$ có đồ thị cắt trục tung tại $A(0; -1)$, tiếp tuyến tại $A$ có hệ số góc $k = -3$. Khi đó giá trị của a + b bằng :</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q7" value="A"> <span><strong>A.</strong> $2$.</span></label>
+                <label class="radio-label"><input type="radio" name="q7" value="B"> <span><strong>B.</strong> $3$.</span></label>
+                <label class="radio-label"><input type="radio" name="q7" value="C"> <span><strong>C.</strong> $4$.</span></label>
+                <label class="radio-label"><input type="radio" name="q7" value="D"> <span><strong>D.</strong> $5$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Đồ thị cắt trục tung tại $A(0; -1) \Rightarrow$ thay $x=0, y=-1$ vào hàm số: $\frac{b}{-1} = -1 \Rightarrow b = 1$.<br>
+                Đạo hàm: $y' = \frac{a(-1) - b(1)}{(x-1)^2} = \frac{-a-b}{(x-1)^2}$. <br>
+                Tiếp tuyến tại $A(0; -1)$ có hệ số góc $k = -3 \Rightarrow y'(0) = -3 \Leftrightarrow \frac{-a-b}{(-1)^2} = -3 \Rightarrow -a - 1 = -3 \Rightarrow a = 2$.<br>
+                Vậy $a + b = 2 + 1 = 3$. Chọn <strong>B</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 8 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 8)</strong> Một đoàn tàu chuyển động thẳng khởi hành từ một nhà ga. Quãng đường $S$ (mét) đi được của đoàn tàu là một hàm số của thời gian $t$ (giây), hàm số đó là $S(t) = 6t^2 - t^3$. Thời điểm $t$ (giây) mà tại đó vận tốc $v(m/s)$ của chuyển động đạt giá trị lớn nhất là:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q8" value="A"> <span><strong>A.</strong> $t = 2s$.</span></label>
+                <label class="radio-label"><input type="radio" name="q8" value="B"> <span><strong>B.</strong> $t = 3s$.</span></label>
+                <label class="radio-label"><input type="radio" name="q8" value="C"> <span><strong>C.</strong> $t = 4s$.</span></label>
+                <label class="radio-label"><input type="radio" name="q8" value="D"> <span><strong>D.</strong> $t = 6s$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Vận tốc $v(t) = S'(t) = 12t - 3t^2$. Xét hàm số $v(t)$, đây là một parabol úp xuống. <br>
+                Đạo hàm $v'(t) = 12 - 6t$. Cho $v'(t) = 0 \Leftrightarrow t = 2$. <br>
+                Lập bảng biến thiên dễ thấy vận tốc đạt lớn nhất tại $t = 2$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 9 -->
+        <div class="question-box" data-correct="B" data-type="mcq">
+            <p><strong>Câu 9)</strong> Cho tứ diện đều $ABCD$ có tất cả các cạnh đều bằng $a$. Tính cosin của góc giữa hai mặt phẳng $(ABC)$ và $(BCD)$.</p>
+            <div class="grid grid-cols-2 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q9" value="A"> <span><strong>A.</strong> $\cos \alpha = \frac{1}{6}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q9" value="B"> <span><strong>B.</strong> $\cos \alpha = \frac{1}{3}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q9" value="C"> <span><strong>C.</strong> $\cos \alpha = \frac{1}{4}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q9" value="D"> <span><strong>D.</strong> $\cos \alpha = \frac{1}{2}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Gọi $M$ là trung điểm $BC$. Vì tam giác $ABC$ và $DBC$ đều nên $AM \perp BC$ và $DM \perp BC$. <br>
+                Góc giữa hai mặt phẳng $(ABC)$ và $(BCD)$ là góc giữa $AM$ và $DM$, ký hiệu là $\alpha = \widehat{AMD}$.<br>
+                Độ dài $AM = DM = \frac{a\sqrt{3}}{2}$ (đường cao tam giác đều cạnh a). Áp dụng định lý hàm số cosin trong $\Delta AMD$:<br>
+                $\cos \alpha = \frac{AM^2 + DM^2 - AD^2}{2 \cdot AM \cdot DM} = \frac{\frac{3a^2}{4} + \frac{3a^2}{4} - a^2}{2 \cdot \frac{3a^2}{4}} = \frac{2/4}{6/4} = \frac{1}{3}$. Chọn <strong>B</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 10 -->
+        <div class="question-box" data-correct="C" data-type="mcq">
+            <p><strong>Câu 10)</strong> Thể tích của khối lập phương có cạnh bằng 2 bằng:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q10" value="A"> <span><strong>A.</strong> $2$.</span></label>
+                <label class="radio-label"><input type="radio" name="q10" value="B"> <span><strong>B.</strong> $\frac{8}{3}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q10" value="C"> <span><strong>C.</strong> $8$.</span></label>
+                <label class="radio-label"><input type="radio" name="q10" value="D"> <span><strong>D.</strong> $4$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Thể tích khối lập phương cạnh $a$ là $V = a^3$. Với $a = 2 \Rightarrow V = 2^3 = 8$. Chọn <strong>C</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 11 -->
+        <div class="question-box" data-correct="C" data-type="mcq">
+            <p><strong>Câu 11)</strong> Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $B$. Cho $AB = 3a, BC = 4a, CC' = 2a$. Thể tích lăng trụ này bằng:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q11" value="A"> <span><strong>A.</strong> $24a^3$.</span></label>
+                <label class="radio-label"><input type="radio" name="q11" value="B"> <span><strong>B.</strong> $4a^3$.</span></label>
+                <label class="radio-label"><input type="radio" name="q11" value="C"> <span><strong>C.</strong> $12a^3$.</span></label>
+                <label class="radio-label"><input type="radio" name="q11" value="D"> <span><strong>D.</strong> $8a^3$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Diện tích đáy: $S_{ABC} = \frac{1}{2} \cdot AB \cdot BC = \frac{1}{2} \cdot 3a \cdot 4a = 6a^2$.<br>
+                Vì lăng trụ đứng nên chiều cao $h = CC' = 2a$.<br>
+                Thể tích: $V = S_{ABC} \cdot h = 6a^2 \cdot 2a = 12a^3$. Chọn <strong>C</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 12 -->
+        <div class="question-box" data-correct="B" data-type="mcq">
+            <p><strong>Câu 12)</strong> Cho hình chóp $S.ABCD$ có đáy là hình vuông. Tam giác $SAB$ đều và nằm trong mặt phẳng vuông góc với đáy. Biết diện tích của tam giác $SAB$ là $9\sqrt{3}$ (cm²). Thể tích khối chóp $S.ABCD$ là:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q12" value="A"> <span><strong>A.</strong> $18\sqrt{3}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q12" value="B"> <span><strong>B.</strong> $36\sqrt{3}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q12" value="C"> <span><strong>C.</strong> $81\sqrt{3}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q12" value="D"> <span><strong>D.</strong> $9\sqrt{3}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Gọi cạnh hình vuông đáy là $x$. Khi đó $\Delta SAB$ đều có cạnh là $x$. <br>
+                Diện tích $\Delta SAB = \frac{x^2\sqrt{3}}{4} = 9\sqrt{3} \Rightarrow x^2 = 36 \Rightarrow x = 6$.<br>
+                Chiều cao khối chóp là chiều cao $SH$ của $\Delta SAB$: $SH = \frac{x\sqrt{3}}{2} = 3\sqrt{3}$.<br>
+                Diện tích đáy $S_{ABCD} = x^2 = 36$.<br>
+                Thể tích $V = \frac{1}{3} S_{ABCD} \cdot SH = \frac{1}{3} \cdot 36 \cdot 3\sqrt{3} = 36\sqrt{3}$. Chọn <strong>B</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 13 -->
+        <div class="question-box" data-correct="C" data-type="mcq">
+            <p><strong>Câu 13)</strong> Cho hình chóp đều $S.ABCD$, cạnh đáy bằng $a$, góc giữa mặt bên và mặt đáy là $60^\circ$. Tính khoảng cách từ điểm $B$ đến mặt phẳng $(SCD)$.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q13" value="A"> <span><strong>A.</strong> $\frac{a\sqrt{3}}{4}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q13" value="B"> <span><strong>B.</strong> $\frac{a}{4}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q13" value="C"> <span><strong>C.</strong> $\frac{a\sqrt{3}}{2}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q13" value="D"> <span><strong>D.</strong> $\frac{a}{2}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Gọi $O$ là tâm đáy, $M$ là trung điểm $CD$. Góc giữa $(SCD)$ và đáy là $\widehat{SMO} = 60^\circ$.<br>
+                Ta có $AB \parallel (SCD)$ nên $d(B, (SCD)) = d(A, (SCD)) = 2d(O, (SCD))$.<br>
+                Kẻ $OH \perp SM$ tại $H$, suy ra $OH \perp (SCD)$. Khoảng cách từ $O$ đến $(SCD)$ là $OH$.<br>
+                Trong tam giác vuông $SOM$, $OH = OM \cdot \sin \widehat{SMO} = \frac{a}{2} \cdot \sin 60^\circ = \frac{a\sqrt{3}}{4}$.<br>
+                Vậy $d(B, (SCD)) = 2 \cdot \frac{a\sqrt{3}}{4} = \frac{a\sqrt{3}}{2}$. Chọn <strong>C</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 14 -->
+        <div class="question-box" data-correct="B" data-type="mcq">
+            <p><strong>Câu 14)</strong> Cho $A$ và $B$ là hai biến cố xung khắc. Khẳng định nào sau đây là sai</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q14" value="A"> <span><strong>A.</strong> $P(A \cup B) = P(A) + P(B)$.</span></label>
+                <label class="radio-label"><input type="radio" name="q14" value="B"> <span><strong>B.</strong> $P(A \cup B) = P(A)P(B)$.</span></label>
+                <label class="radio-label"><input type="radio" name="q14" value="C"> <span><strong>C.</strong> $P(A \cup B) = P(A) + P(B) - P(AB)$.</span></label>
+                <label class="radio-label"><input type="radio" name="q14" value="D"> <span><strong>D.</strong> $P(AB) = 0$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Hai biến cố xung khắc thì $A \cap B = \emptyset \Rightarrow P(AB) = 0$. Do đó $P(A \cup B) = P(A) + P(B)$.<br>
+                Công thức tổng quát $P(A \cup B) = P(A) + P(B) - P(AB)$ vẫn luôn đúng (vì $P(AB)=0$). Khẳng định <strong>B</strong> sai.
+            </div>
+        </div>
+
+        <!-- Câu 15 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 15)</strong> Hai học sinh cùng giải 1 bài tập toán một cách độc lập. Xác suất giải đúng bài tập toán của 2 học sinh lần lượt là $\frac{1}{2}$ và $\frac{1}{3}$. Xác suất để cả hai học sinh không giải được bài tập toán bằng:</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q15" value="A"> <span><strong>A.</strong> $\frac{1}{3}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q15" value="B"> <span><strong>B.</strong> $\frac{1}{2}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q15" value="C"> <span><strong>C.</strong> $\frac{5}{6}$.</span></label>
+                <label class="radio-label"><input type="radio" name="q15" value="D"> <span><strong>D.</strong> $\frac{1}{6}$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Xác suất HS1 không giải được là $1 - \frac{1}{2} = \frac{1}{2}$. Xác suất HS2 không giải được là $1 - \frac{1}{3} = \frac{2}{3}$.<br>
+                Vì hai học sinh giải độc lập, xác suất cả hai không giải được là $\frac{1}{2} \cdot \frac{2}{3} = \frac{1}{3}$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+        <!-- Câu 16 -->
+        <div class="question-box" data-correct="A" data-type="mcq">
+            <p><strong>Câu 16)</strong> Khảo sát một trường trung học phổ thông, người ta thấy có $20\%$ học sinh thuận tay trái và $35\%$ học sinh bị cận thị. Giả sử đặc điểm thuận tay nào không ảnh hưởng đến việc học sinh có bị cận thị hay không. Gặp ngẫu nhiên một học sinh của trường. Tính xác suất của biến cố học sinh đó bị cận thị hoặc thuận tay trái.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                <label class="radio-label"><input type="radio" name="q16" value="A"> <span><strong>A.</strong> $0,48$.</span></label>
+                <label class="radio-label"><input type="radio" name="q16" value="B"> <span><strong>B.</strong> $0,84$.</span></label>
+                <label class="radio-label"><input type="radio" name="q16" value="C"> <span><strong>C.</strong> $0,42$.</span></label>
+                <label class="radio-label"><input type="radio" name="q16" value="D"> <span><strong>D.</strong> $0,56$.</span></label>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Gọi $A$ là biến cố học sinh thuận tay trái, $P(A) = 0.2$. Gọi $B$ là biến cố bị cận thị, $P(B) = 0.35$.<br>
+                Vì hai biến cố độc lập nên $P(AB) = P(A) \cdot P(B) = 0.2 \cdot 0.35 = 0.07$.<br>
+                Xác suất học sinh đó bị cận thị HOẶC thuận tay trái là $P(A \cup B) = P(A) + P(B) - P(AB) = 0.2 + 0.35 - 0.07 = 0.48$. Chọn <strong>A</strong>.
+            </div>
+        </div>
+
+
+        <!-- PHẦN 2 -->
+        <div class="part-title">PHẦN 2. Câu trắc nghiệm đúng sai (2 điểm).</div>
+        <p class="mb-4 italic">Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</p>
+        <p class="text-sm text-gray-500 mb-6 font-semibold">Quy tắc tính điểm mỗi câu: Đúng 1 ý: 0.1đ | Đúng 2 ý: 0.25đ | Đúng 3 ý: 0.5đ | Đúng cả 4 ý: 1.0đ.</p>
+
+        <!-- Câu 1 TF -->
+        <div class="question-box" data-type="tf">
+            <p><strong>Câu 1)</strong> Một hộp có chứa 5 quả cầu trắng và 6 quả cầu đen cùng kích thước và khối lượng. Lấy ra ngẫu nhiên cùng một lúc 4 quả cầu. Khi đó, xác xuất để trong 4 quả cầu lấy ra:</p>
+            <div class="mt-4 overflow-x-auto">
+                <table class="w-full text-left border-collapse border border-gray-300">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="border border-gray-300 px-4 py-2">Khẳng định</th>
+                            <th class="border border-gray-300 px-4 py-2 w-24 text-center">Đúng</th>
+                            <th class="border border-gray-300 px-4 py-2 w-24 text-center">Sai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-part="a" data-ans="true">
+                            <td class="border border-gray-300 px-4 py-2"><strong>a)</strong> Hai quả cầu trắng bằng: $\frac{5}{11}$</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1a" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1a" value="false" class="w-5 h-5"></td>
+                        </tr>
+                        <tr data-part="b" data-ans="true">
+                            <td class="border border-gray-300 px-4 py-2"><strong>b)</strong> Ít nhất 3 quả cầu đen bằng: $\frac{23}{66}$</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1b" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1b" value="false" class="w-5 h-5"></td>
+                        </tr>
+                        <tr data-part="c" data-ans="true">
+                            <td class="border border-gray-300 px-4 py-2"><strong>c)</strong> Toàn cầu trắng bằng: $\frac{1}{66}$</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1c" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1c" value="false" class="w-5 h-5"></td>
+                        </tr>
+                        <tr data-part="d" data-ans="false">
+                            <td class="border border-gray-300 px-4 py-2"><strong>d)</strong> Không có cầu trắng bằng: $\frac{65}{66}$</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1d" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf1d" value="false" class="w-5 h-5"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> Số phần tử không gian mẫu: $n(\Omega) = C^4_{11} = 330$.<br>
+                <strong>a) ĐÚNG:</strong> Lấy 2 trắng và 2 đen: $C^2_5 \cdot C^2_6 = 10 \cdot 15 = 150$. Xác suất: $P = \frac{150}{330} = \frac{5}{11}$.<br>
+                <strong>b) ĐÚNG:</strong> Ít nhất 3 đen gồm (3 đen, 1 trắng) và (4 đen, 0 trắng): $C^3_6 \cdot C^1_5 + C^4_6 \cdot C^0_5 = 20 \cdot 5 + 15 \cdot 1 = 115$. $P = \frac{115}{330} = \frac{23}{66}$.<br>
+                <strong>c) ĐÚNG:</strong> Toàn trắng (4 trắng): $C^4_5 = 5$. $P = \frac{5}{330} = \frac{1}{66}$.<br>
+                <strong>d) SAI:</strong> Không có cầu trắng (tức là 4 đen): $C^4_6 = 15$. $P = \frac{15}{330} = \frac{1}{22}$ (Khác $\frac{65}{66}$, $\frac{65}{66}$ là xác suất có ít nhất 1 cầu trắng).
+            </div>
+        </div>
+
+        <!-- Câu 2 TF -->
+        <div class="question-box" data-type="tf">
+            <p><strong>Câu 2)</strong> Mỗi khẳng định sau đây đúng hay sai?</p>
+            <div class="mt-4 overflow-x-auto">
+                <table class="w-full text-left border-collapse border border-gray-300">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="border border-gray-300 px-4 py-2">Khẳng định</th>
+                            <th class="border border-gray-300 px-4 py-2 w-24 text-center">Đúng</th>
+                            <th class="border border-gray-300 px-4 py-2 w-24 text-center">Sai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-part="a" data-ans="true">
+                            <td class="border border-gray-300 px-4 py-2"><strong>a)</strong> $(\ln x)'' = \frac{-1}{x^2}$</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2a" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2a" value="false" class="w-5 h-5"></td>
+                        </tr>
+                        <tr data-part="b" data-ans="false">
+                            <td class="border border-gray-300 px-4 py-2"><strong>b)</strong> $(\cos^2 x)' = -2\sin x$</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2b" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2b" value="false" class="w-5 h-5"></td>
+                        </tr>
+                        <tr data-part="c" data-ans="true">
+                            <td class="border border-gray-300 px-4 py-2"><strong>c)</strong> Cho hàm số $f(x) = \frac{x+1}{x}$. Ta có $f''(1) = 2$.</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2c" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2c" value="false" class="w-5 h-5"></td>
+                        </tr>
+                        <tr data-part="d" data-ans="true">
+                            <td class="border border-gray-300 px-4 py-2"><strong>d)</strong> Đạo hàm cấp hai của hàm số $y = \sin 2x$ có giá trị lớn nhất bằng 4.</td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2d" value="true" class="w-5 h-5"></td>
+                            <td class="border border-gray-300 px-4 py-2 text-center"><input type="radio" name="tf2d" value="false" class="w-5 h-5"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong><br>
+                <strong>a) ĐÚNG:</strong> $(\ln x)' = \frac{1}{x} = x^{-1} \Rightarrow (\ln x)'' = -1 \cdot x^{-2} = \frac{-1}{x^2}$.<br>
+                <strong>b) SAI:</strong> $(\cos^2 x)' = 2\cos x \cdot (\cos x)' = 2\cos x \cdot (-\sin x) = -\sin 2x$.<br>
+                <strong>c) ĐÚNG:</strong> $f(x) = 1 + x^{-1} \Rightarrow f'(x) = -x^{-2} \Rightarrow f''(x) = 2x^{-3} = \frac{2}{x^3} \Rightarrow f''(1) = 2$.<br>
+                <strong>d) ĐÚNG:</strong> $y' = 2\cos 2x \Rightarrow y'' = -4\sin 2x$. Vì $-1 \leq \sin 2x \leq 1$ nên giá trị lớn nhất của $y''$ là $-4 \cdot (-1) = 4$.
+            </div>
+        </div>
+
+        <!-- PHẦN 3 -->
+        <div class="part-title">PHẦN 3. Câu trắc nghiệm trả lời ngắn (1 điểm).</div>
+        <p class="mb-4 italic">Thí sinh trả lời từ câu 1 đến câu 2.</p>
+
+        <!-- Câu 1 Short -->
+        <div class="question-box" data-type="short" data-ans="12">
+            <p><strong>Câu 1)</strong> Một máy bay tại độ cao 8 km bắt đầu hạ độ cao theo quỹ đạo là một phần của parabol. Sau khi di chuyển theo phương ngang 1 km thì độ cao chỉ còn 6 km. Máy bay tiếp tục hạ độ cao còn 3 km sau khi đi được 4 km theo phương ngang và phóng 1 tên lửa theo phương tiếp tuyến tại điểm phóng để hướng đến và trúng mục tiêu. Giả sử rằng quỹ đạo chuyển động của tên lửa là đường thẳng thì mục tiêu cách vị trí phóng tên lửa theo phương ngang là bao nhiêu km.</p>
+            
+            <img src="1III.png" alt="Đồ thị hàm số Parabol bài toán máy bay" class="my-4 max-w-full md:max-w-md mx-auto border" onerror="this.src='https://via.placeholder.com/400x300?text=Vui+l%C3%B2ng+t%E1%BA%A3i+%E1%BA%A3nh+1III.png+v%C3%A0o+th%C6%B0+m%E1%BB%A5c'">
+            
+            <div class="mt-2 flex items-center">
+                <span class="mr-2 font-bold text-blue-700">Đáp án của bạn:</span>
+                <input type="text" name="short1" class="border border-blue-400 px-3 py-1 rounded w-32 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> 
+                Chọn hệ trục tọa độ với $O(0;0)$ nằm ở dưới mặt đất ứng với điểm bắt đầu hạ độ cao. Phương trình Parabol có dạng $y = ax^2 + bx + c$.<br>
+                - Tại $x=0$, $y=8 \Rightarrow c = 8$.<br>
+                - Tại $x=1$, $y=6 \Rightarrow a + b + 8 = 6 \Leftrightarrow a + b = -2$ (1)<br>
+                - Tại $x=4$, $y=3$ (điểm $M$) $\Rightarrow 16a + 4b + 8 = 3 \Leftrightarrow 16a + 4b = -5$ (2)<br>
+                Giải hệ (1), (2) ta được $a = \frac{1}{4}, b = -\frac{9}{4}$. Vậy $y = \frac{1}{4}x^2 - \frac{9}{4}x + 8$.<br>
+                Vị trí phóng tên lửa là $M(4; 3)$. Đạo hàm $y' = \frac{1}{2}x - \frac{9}{4}$. Hệ số góc tiếp tuyến tại $M$ là $k = y'(4) = \frac{1}{2}(4) - \frac{9}{4} = -\frac{1}{4}$.<br>
+                Phương trình tiếp tuyến (quỹ đạo tên lửa): $y - 3 = -\frac{1}{4}(x - 4) \Leftrightarrow y = -\frac{1}{4}x + 4$.<br>
+                Mục tiêu ở trên mặt đất ($y=0$): $0 = -\frac{1}{4}x + 4 \Leftrightarrow x = 16$.<br>
+                Khoảng cách theo phương ngang từ vị trí phóng ($x=4$) đến mục tiêu ($x=16$) là: $16 - 4 = 12$ km.<br>
+                <strong>Đáp án đúng: 12</strong>
+            </div>
+        </div>
+
+        <!-- Câu 2 Short -->
+        <div class="question-box" data-type="short" data-ans="0.93">
+            <p><strong>Câu 2)</strong> Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng $1, SA = SB = SC = SD = \sqrt{2}$. Tính khoảng cách giữa hai đường thẳng $SB$ và $AD$. (làm tròn đến hàng phần trăm)</p>
+            <div class="mt-2 flex items-center">
+                <span class="mr-2 font-bold text-blue-700">Đáp án của bạn:</span>
+                <input type="text" name="short2" class="border border-blue-400 px-3 py-1 rounded w-32 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div class="solution">
+                <strong>Lời giải:</strong> 
+                Vì $AD \parallel BC \Rightarrow AD \parallel (SBC)$. Nên $d(AD, SB) = d(AD, (SBC)) = d(A, (SBC))$.<br>
+                Gọi $O$ là tâm đáy $\Rightarrow d(A, (SBC)) = 2 d(O, (SBC))$.<br>
+                Đáy hình vuông cạnh 1 $\Rightarrow AC = \sqrt{2} \Rightarrow OA = \frac{\sqrt{2}}{2}$. Chiều cao chóp $SO = \sqrt{SA^2 - OA^2} = \sqrt{(\sqrt{2})^2 - (\frac{\sqrt{2}}{2})^2} = \sqrt{2 - \frac{1}{2}} = \frac{\sqrt{6}}{2}$.<br>
+                Gọi $M$ là trung điểm $BC \Rightarrow OM = \frac{1}{2}$. Kẻ $OH \perp SM \Rightarrow OH \perp (SBC)$.<br>
+                Trong $\Delta SOM$ vuông tại $O$: $OH = \frac{SO \cdot OM}{\sqrt{SO^2 + OM^2}} = \frac{\frac{\sqrt{6}}{2} \cdot \frac{1}{2}}{\sqrt{\frac{6}{4} + \frac{1}{4}}} = \frac{\frac{\sqrt{6}}{4}}{\frac{\sqrt{7}}{2}} = \frac{\sqrt{42}}{14}$.<br>
+                Vậy $d = 2 \cdot OH = 2 \cdot \frac{\sqrt{42}}{14} = \frac{\sqrt{42}}{7} \approx 0.9258...$<br>
+                Làm tròn đến hàng phần trăm: <strong>0.93</strong>
+            </div>
+        </div>
+
+        <!-- PHẦN 4 -->
+        <div class="part-title">PHẦN 4. Tự luận (3 điểm).</div>
+        <p class="mb-4 italic text-gray-600 text-sm">Phần này giáo viên sẽ tự chấm, hệ thống sẽ chỉ hiển thị lời giải tham khảo sau khi nộp bài. Mỗi câu 1.5 điểm.</p>
+
+        <!-- Câu 1 Essay -->
+        <div class="question-box">
+            <p><strong>Câu 1)</strong> Tính đạo hàm các hàm số:</p>
+            <div class="flex justify-between items-center px-4 md:px-10 mt-2 mb-4">
+                <p>a) $y = 3x^5 - 4\sqrt{x} - \frac{1}{x};$</p>
+                <p>b) $y = x.3^x + \sin \pi x.$</p>
+            </div>
+            <textarea class="w-full border border-gray-300 rounded p-3 h-24 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Nhập bài làm của bạn vào đây (tùy chọn)..."></textarea>
+            <div class="solution mt-2">
+                <strong>Lời giải tham khảo:</strong><br>
+                <strong>a)</strong> $y = 3x^5 - 4x^{\frac{1}{2}} - x^{-1} \Rightarrow y' = 15x^4 - 4 \cdot \frac{1}{2\sqrt{x}} - (-1)x^{-2} = 15x^4 - \frac{2}{\sqrt{x}} + \frac{1}{x^2}$.<br>
+                <strong>b)</strong> $y' = (x)' \cdot 3^x + x \cdot (3^x)' + (\pi x)' \cdot \cos \pi x = 3^x + x \cdot 3^x \ln 3 + \pi \cos \pi x = 3^x(1 + x \ln 3) + \pi \cos \pi x$.
+            </div>
+        </div>
+
+        <!-- Câu 2 Essay -->
+        <div class="question-box">
+            <p><strong>Câu 2)</strong> Cho hình chóp tứ giác đều S.ABCD có cạnh đáy bằng a và cạnh bên $SA = a\sqrt{3}$. Gọi O là giao điểm của AC và BD.</p>
+            <p class="pl-5 mt-1">a) Chứng minh $SO \perp (ABCD)$ và $(SAC) \perp (SBD)$.</p>
+            <p class="pl-5 mt-1">b) Tính góc tạo bởi cạnh bên và mặt đáy.</p>
+            <textarea class="w-full border border-gray-300 rounded p-3 h-24 mt-3 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Nhập bài làm của bạn vào đây (tùy chọn)..."></textarea>
+            <div class="solution mt-2">
+                <strong>Lời giải tham khảo:</strong><br>
+                <strong>a)</strong> <br>
+                - Vì $S.ABCD$ là hình chóp tứ giác đều nên chân đường cao hạ từ $S$ trùng với tâm $O$ của đa giác đáy. Do đó $SO \perp (ABCD)$.<br>
+                - Tứ giác $ABCD$ là hình vuông nên $AC \perp BD$ tại $O$. Lại có $SO \perp BD$ (vì $SO \perp (ABCD)$). Suy ra $BD \perp (SAC)$. Mà $BD \subset (SBD)$ nên $(SAC) \perp (SBD)$.<br>
+                <strong>b)</strong> <br>
+                - Hình chiếu vuông góc của $SA$ lên mặt phẳng $(ABCD)$ là $OA$ (vì $SO \perp (ABCD)$). Do đó góc giữa cạnh bên $SA$ và mặt đáy là góc $\widehat{SAO}$.<br>
+                - Trong hình vuông $ABCD$ cạnh $a$, đường chéo $AC = a\sqrt{2} \Rightarrow OA = \frac{a\sqrt{2}}{2}$.<br>
+                - Trong tam giác vuông $SOA$: $\cos \widehat{SAO} = \frac{OA}{SA} = \frac{\frac{a\sqrt{2}}{2}}{a\sqrt{3}} = \frac{\sqrt{6}}{6}$. <br>
+                - Vậy góc tạo bởi cạnh bên và mặt đáy là $\arccos\left(\frac{\sqrt{6}}{6}\right)$.
+            </div>
+        </div>
+
+        <!-- BẢNG ĐIỂM -->
+        <div id="result-board" class="hidden mt-8 p-6 bg-blue-50 border border-blue-200 rounded-lg text-center">
+            <h2 class="text-2xl font-bold text-blue-800 mb-2">Kết Quả Bài Làm</h2>
+            <p class="text-lg">Điểm Phần 1 (4đ): <span id="score-p1" class="font-bold text-green-600">0</span> / 4.0</p>
+            <p class="text-lg">Điểm Phần 2 (2đ): <span id="score-p2" class="font-bold text-green-600">0</span> / 2.0</p>
+            <p class="text-lg">Điểm Phần 3 (1đ): <span id="score-p3" class="font-bold text-green-600">0</span> / 1.0</p>
+            <div class="my-4 border-t border-blue-200 w-1/2 mx-auto"></div>
+            <p class="text-xl font-bold text-blue-900">Tổng điểm Trắc Nghiệm: <span id="total-auto" class="text-3xl text-red-600">0</span> / 7.0 điểm</p>
+            <p class="text-sm text-gray-500 mt-2">* Phần tự luận (3 điểm) cần tự đối chiếu đáp án chi tiết phía dưới.</p>
+        </div>
+
+        <!-- NÚT KẾT THÚC -->
+        <div class="mt-8 text-center pb-10">
+            <button id="submit-btn" onclick="finishTest()" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-10 rounded-full text-xl shadow-lg transition duration-300">
+                KẾT THÚC VÀ XEM ĐIỂM
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function finishTest() {
+            if(!confirm("Bạn có chắc chắn muốn nộp bài? Hệ thống sẽ chấm điểm và hiển thị đáp án chi tiết.")) return;
+
+            let scoreP1 = 0;
+            let scoreP2 = 0;
+            let scoreP3 = 0;
+
+            // Chấm Phần 1 (Trắc nghiệm nhiều lựa chọn - 0.25đ/câu)
+            const mcqQuestions = document.querySelectorAll('div[data-type="mcq"]');
+            mcqQuestions.forEach(q => {
+                const correctAns = q.getAttribute('data-correct');
+                const radios = q.querySelectorAll('input[type="radio"]');
+                let answered = false;
+
+                radios.forEach(radio => {
+                    if (radio.checked) {
+                        answered = true;
+                        if (radio.value === correctAns) {
+                            scoreP1 += 0.25;
+                            radio.nextElementSibling.classList.add('correct-text');
+                        } else {
+                            radio.nextElementSibling.classList.add('wrong-text');
+                        }
+                    }
+                    if(radio.value === correctAns && !radio.checked) {
+                        // Highlight đáp án đúng nếu học sinh chọn sai
+                        radio.nextElementSibling.classList.add('correct-text');
+                    }
+                    radio.disabled = true; // Khóa input
+                });
+            });
+
+            // Chấm Phần 2 (Đúng / Sai)
+            const tfQuestions = document.querySelectorAll('div[data-type="tf"]');
+            tfQuestions.forEach(q => {
+                let correctCount = 0;
+                const rows = q.querySelectorAll('tbody tr');
+                
+                rows.forEach(row => {
+                    const correctAns = row.getAttribute('data-ans');
+                    const radios = row.querySelectorAll('input[type="radio"]');
+                    
+                    let rowCorrect = false;
+                    radios.forEach(radio => {
+                        if (radio.checked) {
+                            if (radio.value === correctAns) {
+                                correctCount++;
+                                rowCorrect = true;
+                                row.classList.add('bg-green-100');
+                            } else {
+                                row.classList.add('bg-red-100');
+                            }
+                        }
+                        radio.disabled = true;
+                    });
+                    
+                    // Nếu chưa chọn cũng coi như sai
+                });
+
+                // Tính điểm theo quy tắc:
+                // 4 ý đúng: 1.0; 3 ý: 0.5; 2 ý: 0.25; 1 ý: 0.1; 0 ý: 0
+                if (correctCount === 4) scoreP2 += 1.0;
+                else if (correctCount === 3) scoreP2 += 0.5;
+                else if (correctCount === 2) scoreP2 += 0.25;
+                else if (correctCount === 1) scoreP2 += 0.1;
+            });
+
+            // Chấm Phần 3 (Trả lời ngắn)
+            const shortQuestions = document.querySelectorAll('div[data-type="short"]');
+            shortQuestions.forEach(q => {
+                const correctAns = q.getAttribute('data-ans');
+                const input = q.querySelector('input[type="text"]');
+                const userVal = input.value.trim().replace(',', '.'); // Cho phép dùng dấu phẩy cho số thập phân
+                
+                if (userVal === correctAns) {
+                    scoreP3 += 0.5;
+                    input.classList.add('bg-green-100', 'border-green-500', 'text-green-800');
+                } else {
+                    input.classList.add('bg-red-100', 'border-red-500', 'text-red-800');
+                }
+                input.disabled = true;
+            });
+
+            // Khóa textarea tự luận
+            document.querySelectorAll('textarea').forEach(ta => ta.disabled = true);
+
+            // Cập nhật bảng điểm
+            document.getElementById('score-p1').innerText = scoreP1.toFixed(2);
+            document.getElementById('score-p2').innerText = scoreP2.toFixed(2);
+            document.getElementById('score-p3').innerText = scoreP3.toFixed(2);
+            
+            const totalAuto = scoreP1 + scoreP2 + scoreP3;
+            document.getElementById('total-auto').innerText = totalAuto.toFixed(2);
+            
+            // Hiển thị bảng điểm và lời giải
+            document.getElementById('result-board').classList.remove('hidden');
+            document.getElementById('submit-btn').style.display = 'none';
+
+            const solutions = document.querySelectorAll('.solution');
+            solutions.forEach(sol => {
+                sol.style.display = 'block';
+            });
+
+            // Cuộn lên bảng điểm
+            document.getElementById('result-board').scrollIntoView({ behavior: 'smooth' });
+
+            // Yêu cầu MathJax render lại các công thức trong khung lời giải (đề phòng)
+            if (window.MathJax) {
+                MathJax.typesetPromise().then(() => {
+                    console.log('MathJax re-rendered successfully.');
+                }).catch((err) => console.log('MathJax error: ', err.message));
+            }
+        }
+    </script>
+</body>
+</html>
